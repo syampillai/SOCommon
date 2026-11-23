@@ -16,6 +16,6 @@ added to the existing methods, I tried to revamp the existing code
 <dependency>
     <groupId>com.storedobject</groupId>
     <artifactId>so-common</artifactId>
-    <version>6.2.0</version>
+    <version>6.2.1</version>
 </dependency>
 ```

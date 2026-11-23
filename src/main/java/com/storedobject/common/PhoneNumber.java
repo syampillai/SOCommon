@@ -114,6 +114,8 @@ public final class PhoneNumber {
                 return phone.startsWith("+2547") ? 12 : -10;
             case "PK":
                 return phone.startsWith("+923") ? 12 : 11;
+            case "NP":
+                return phone.startsWith("+9779") ? 13 : 11;
             case "GE":
             case "IN":
             case "IR":
@@ -126,7 +128,6 @@ public final class PhoneNumber {
             case "KW":
             case "OM":
             case "QA":
-            case "NP":
                 return 11;
             case "UK":
                 return -11;
