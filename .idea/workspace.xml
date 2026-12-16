@@ -46,61 +46,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0011775467067292" />
-      <entry key="MS500" value="1.2595348176357644" />
-      <entry key="S2" value="1.7137545784856787" />
-      <entry key="S5" value="1.873845635907334" />
-      <entry key="S10" value="1.947625121261758" />
-      <entry key="S30" value="2.7418395031042575" />
-      <entry key="S60" value="4.132599932907583" />
-      <entry key="M2" value="5.7402743499286055" />
-      <entry key="M5" value="9.553678655823033" />
-      <entry key="M10" value="17.185158736139336" />
-      <entry key="M15" value="23.560966228590285" />
-      <entry key="M30" value="37.54866008217548" />
-      <entry key="H1" value="59.20749528870997" />
-      <entry key="H2" value="92.39220774353919" />
-      <entry key="H4" value="142.91511864566218" />
-      <entry key="D1" value="285.2583213414589" />
-      <entry key="W1" value="336.1736512083578" />
+      <entry key="MS100" value="1.2270503982386445E-7" />
+      <entry key="MS500" value="0.052225239131029555" />
+      <entry key="S2" value="0.7733323768876976" />
+      <entry key="S5" value="1.3630156349924343" />
+      <entry key="S10" value="1.6610736180300625" />
+      <entry key="S30" value="2.600178723371985" />
+      <entry key="S60" value="4.024426034198507" />
+      <entry key="M2" value="5.664648185020139" />
+      <entry key="M5" value="9.503131667199806" />
+      <entry key="M10" value="17.13963647781236" />
+      <entry key="M15" value="23.519340292969453" />
+      <entry key="M30" value="37.5154761912299" />
+      <entry key="H1" value="59.181326986811456" />
+      <entry key="H2" value="92.37178791004324" />
+      <entry key="H4" value="142.899324758595" />
+      <entry key="D1" value="285.25306700444935" />
+      <entry key="W1" value="336.1727666048403" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="4.629494612440439E-155" />
-      <entry key="S2" value="2.6084552817152754E-39" />
-      <entry key="S5" value="3.68598325851278E-16" />
-      <entry key="S10" value="1.9199133557805757E-8" />
-      <entry key="S30" value="0.00277870139070282" />
-      <entry key="S60" value="0.07269665728995023" />
-      <entry key="M2" value="0.5782191629780515" />
-      <entry key="M5" value="3.2770021987121023" />
-      <entry key="M10" value="7.9883978575718215" />
-      <entry key="M15" value="11.839753482335936" />
-      <entry key="M30" value="22.273628355305163" />
-      <entry key="H1" value="43.99651053270688" />
-      <entry key="H2" value="80.48232791483548" />
-      <entry key="H4" value="132.08927862921777" />
-      <entry key="D1" value="257.64835921278944" />
-      <entry key="W1" value="299.1241471470183" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000000002" />
+      <entry key="S10" value="1.0000000163743905" />
+      <entry key="S30" value="1.0026351360925865" />
+      <entry key="S60" value="1.0707937678329884" />
+      <entry key="M2" value="1.5706013218946968" />
+      <entry key="M5" value="4.259664103217794" />
+      <entry key="M10" value="8.967237162085993" />
+      <entry key="M15" value="12.818835799612712" />
+      <entry key="M30" value="23.253943880474715" />
+      <entry key="H1" value="44.97706512356591" />
+      <entry key="H2" value="81.46454031374309" />
+      <entry key="H4" value="133.07468113128175" />
+      <entry key="D1" value="258.6436134395447" />
+      <entry key="W1" value="300.12336003514383" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.007865634189654306" />
-      <entry key="MS500" value="0.5185900338866269" />
-      <entry key="S2" value="1.3959042367434167" />
-      <entry key="S5" value="1.7288602581078343" />
-      <entry key="S10" value="1.8717203095999981" />
-      <entry key="S30" value="2.717938143421898" />
-      <entry key="S60" value="4.190306214483819" />
-      <entry key="M2" value="6.304788572153086" />
-      <entry key="M5" value="12.808592808979983" />
-      <entry key="M10" value="25.146711250782143" />
-      <entry key="M15" value="35.37391477550474" />
-      <entry key="M30" value="59.79664291823257" />
-      <entry key="H1" value="103.17796799412658" />
-      <entry key="H2" value="172.8497101014888" />
-      <entry key="H4" value="274.9829749855008" />
-      <entry key="D1" value="542.8990401440047" />
-      <entry key="W1" value="635.2965022493563" />
+      <entry key="MS100" value="0.001098690890471696" />
+      <entry key="MS500" value="0.277464495932879" />
+      <entry key="S2" value="1.3411874698024897" />
+      <entry key="S5" value="2.130159403533083" />
+      <entry key="S10" value="2.530469659896669" />
+      <entry key="S30" value="3.5550561152228726" />
+      <entry key="S60" value="5.069329985997981" />
+      <entry key="M2" value="7.216063182996134" />
+      <entry key="M5" value="13.738555954174759" />
+      <entry key="M10" value="26.078964446791588" />
+      <entry key="M15" value="36.31066173007547" />
+      <entry key="M30" value="60.74341875312207" />
+      <entry key="H1" value="104.13217654140774" />
+      <entry key="H2" value="173.81141352429245" />
+      <entry key="H4" value="275.95253865212266" />
+      <entry key="D1" value="543.889032288361" />
+      <entry key="W1" value="636.2948294107822" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -115,48 +115,48 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AUAddress.executor": "Run",
-    "Application.DateUtility.executor": "Run",
-    "Application.HTMLText.executor": "Run",
-    "Application.HTTP2.executor": "Run",
-    "Application.IPLocation.executor": "Run",
-    "Application.JSON.executor": "Run",
-    "Application.NPAddress.executor": "Run",
-    "Application.NZAddress.executor": "Run",
-    "Application.StringList.executor": "Run",
-    "Application.StringUtility.executor": "Run",
-    "Application.USAddress.executor": "Run",
-    "Maven.so-common [clean].executor": "Run",
-    "Maven.so-common [deploy].executor": "Run",
-    "Maven.so-common [install].executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "dart.analysis.tool.window.visible": "false",
-    "git-widget-placeholder": "master",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/syam/IdeaProjects/SOComponents",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "preferences.lookFeel",
-    "show.migrate.to.gradle.popup": "false",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AUAddress.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DateUtility.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HTMLText.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HTTP2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IPLocation.executor&quot;: &quot;Run&quot;,
+    &quot;Application.JSON.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NPAddress.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NZAddress.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StringList.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StringUtility.executor&quot;: &quot;Run&quot;,
+    &quot;Application.USAddress.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.so-common [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.so-common [deploy].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.so-common [install].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/syam/IdeaProjects/SOComponents&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;show.migrate.to.gradle.popup&quot;: &quot;false&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration default="true" type="JetRunConfigurationType">
       <module name="SOCommon" />
@@ -346,14 +346,6 @@
       <workItem from="1778044574803" duration="6427000" />
       <workItem from="1778521368606" duration="98000" />
       <workItem from="1781126285405" duration="1433000" />
-    </task>
-    <task id="LOCAL-00060" summary="Upgrade Java version and update to version 5.0.1&#10;&#10;Updated project to use Java 21 (JDK and Maven configuration). Bumped version in pom.xml to 5.0.1. Replaced thread executor with virtual threads for improved performance.  &#10;Note: Requires Java 21. If you want to use older versions of Java, please use 4.x versions.">
-      <option name="closed" value="true" />
-      <created>1740476452342</created>
-      <option name="number" value="00060" />
-      <option name="presentableId" value="LOCAL-00060" />
-      <option name="project" value="LOCAL" />
-      <updated>1740476452343</updated>
     </task>
     <task id="LOCAL-00061" summary="Version 5.0.2  &#10;Note: Requires Java 21. If you want to use older versions of Java, please use 4.x versions.&#10;&#10;Replace daemon threads with virtual threads for improved performance&#10;&#10;Dropped the class DaemonThread. You can use virtual thread instead of such a class.  &#10;&#10;Replaced all custom daemon thread implementations with virtual threads to leverage modern concurrency features. The transition improves system resource management and aligns with Java 21's capabilities. Also included minor bug fixes and optimizations for thread-safe behaviors.">
       <option name="closed" value="true" />
@@ -739,7 +731,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797407914947</updated>
     </task>
-    <option name="localTasksCounter" value="109" />
+    <task id="LOCAL-00109" summary="Add Australian and New Zealand address support&#10;&#10;Add country-specific address parsing and formatting, including state and suburb/RD handling and required postal-code validation. Clamp negative PO Box numbers to zero, update the parent POM to 1.1.19, and bump the project version to 6.2.2. Refresh IntelliJ workspace metadata for the new address classes.">
+      <option name="closed" value="true" />
+      <created>1797414008744</created>
+      <option name="number" value="00109" />
+      <option name="presentableId" value="LOCAL-00109" />
+      <option name="project" value="LOCAL" />
+      <updated>1797414008744</updated>
+    </task>
+    <option name="localTasksCounter" value="110" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

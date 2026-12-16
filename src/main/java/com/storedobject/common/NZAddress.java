@@ -34,7 +34,7 @@ public class NZAddress extends Address {
     @Override
     boolean parse() throws SOException {
         if(getAreaName().isBlank()) {
-            throw new SOException("Town/city is mandatory");
+            throw new SOException(getAreaCaption() + " is mandatory");
         }
         if(poBox == 0) {
             String s = getStreetName();
@@ -141,6 +141,11 @@ public class NZAddress extends Address {
     @Override
     int poBoxPosition() {
         return 0;
+    }
+
+    @Override
+    public String getAreaCaption() {
+        return "Town/city";
     }
 
     @Override

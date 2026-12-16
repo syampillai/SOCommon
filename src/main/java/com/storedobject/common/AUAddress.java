@@ -38,7 +38,7 @@ public class AUAddress extends Address {
     @Override
     boolean parse() throws SOException {
         if(getAreaName().isBlank()) {
-            throw new SOException("Area name is mandatory");
+            throw new SOException(getAreaCaption() + " name is mandatory");
         }
         if(poBox == 0) {
             String s = getStreetName();
