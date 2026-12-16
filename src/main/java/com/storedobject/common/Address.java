@@ -145,14 +145,22 @@ public abstract class Address {
         if(lines.length < 4) {
             error(address, "Less than 4 lines");
         }
-        if(lines[0].length() < 4) {
+        if(lines[0].length() < 3) {
             error(address, "First line");
         }
         String cc = lines[0].substring(0, 2);
         Country country = "XX".equals(cc) ? null : Country.get(Country.check(cc));
         Address a = create(country);
         a.apartmentCode = lines[0].charAt(2);
-        a.apartmentName = lines[0].substring(3).trim();
+        if(lines[0].length() < 4) {
+            if(a.allowBlankApartment()) {
+                a.apartmentName = "";
+            } else {
+                error(address, a.getTypeValue() + " cannot be blank");
+            }
+        } else {
+            a.apartmentName = lines[0].substring(3).trim();
+        }
         switch (a.apartmentCode) {
             case '0':
                 if(lines[1].isEmpty() && StringUtility.isDigit(a.apartmentName)) {
@@ -211,6 +219,15 @@ public abstract class Address {
     }
 
     /**
+     * Whether apartment name can be blank or not.
+     *
+     * @return True or false.
+     */
+    protected boolean allowBlankApartment() {
+        return false;
+    }
+
+    /**
      * Returns if the address is valid or not.
      *
      * @return True or false.
@@ -264,7 +281,7 @@ public abstract class Address {
      * @throws SOException Throws if apartment name is blank.
      */
     protected void blankApartment() throws SOException {
-        if(apartmentName.isBlank()) {
+        if(apartmentName.isBlank() && !allowBlankApartment()) {
             throw new SOException("Blank " + getTypeValue() + " Number/Name");
         }
     }
@@ -683,7 +700,7 @@ public abstract class Address {
      */
     public static String getTypeValue(char type) {
         int i = type - '0';
-        return i < 0 || i > types.size() ? null : types.get(i);
+        return i < 0 || i > types.size() ? "Apartment/Villa/Office" : types.get(i);
     }
 
     /**

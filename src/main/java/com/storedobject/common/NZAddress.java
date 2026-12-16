@@ -25,7 +25,7 @@ import java.util.List;
  *
  * @author Syam
  */
-public class NZAddress extends Address {
+public class NZAddress extends XXAddress {
 
     NZAddress() {
         super();
@@ -44,7 +44,7 @@ public class NZAddress extends Address {
                 throw new SOException("Street name should contain street number");
             }
             if(lines[0].isEmpty()) {
-                throw new SOException("RD / suburb name is mandatory");
+                throw new SOException("RD / Suburb name is mandatory");
             }
         } else {
             if(lines[0].isEmpty()) {
@@ -52,6 +52,12 @@ public class NZAddress extends Address {
             }
         }
         return super.parse();
+    }
+
+    @Override
+    public String getLineCaption(int index) {
+        if(index == 0) return "RD / Suburb Name";
+        return super.getLineCaption(index);
     }
 
     @Override
@@ -149,7 +155,8 @@ public class NZAddress extends Address {
     }
 
     @Override
-    protected void blankApartment() {
+    protected boolean allowBlankApartment() {
+        return true;
     }
 
     @Override
@@ -164,7 +171,11 @@ public class NZAddress extends Address {
 
     @Override
     protected void arrangeLines(ArrayList<String> lines) {
-        lines.set(lines.size() - 3, getSuburb());
-        lines.set(lines.size() - 2, getCity() + " " + postalCode);
+        if(lines.size() >= 3) {
+            lines.set(lines.size() - 3, getSuburb());
+        }
+        if(lines.size() >= 2) {
+            lines.set(lines.size() - 2, getCity() + " " + postalCode);
+        }
     }
 }

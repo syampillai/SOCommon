@@ -146,7 +146,8 @@ public class AUAddress extends Address {
     }
 
     @Override
-    protected void blankApartment() {
+    protected boolean allowBlankApartment() {
+        return true;
     }
 
     @Override

@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6819301b-b0eb-4636-aa7a-2fa7b299ba45" name="Changes" comment="Add Australian and New Zealand address support&#10;&#10;Add country-specific address parsing and formatting, including state and suburb/RD handling and required postal-code validation. Clamp negative PO Box numbers to zero, update the parent POM to 1.1.19, and bump the project version to 6.2.2. Refresh IntelliJ workspace metadata for the new address classes." />
+    <list default="true" id="6819301b-b0eb-4636-aa7a-2fa7b299ba45" name="Changes" comment="Add Australian and New Zealand address support&#10;&#10;Add country-specific address parsing and formatting, including state and suburb/RD handling and required postal-code validation. Clamp negative PO Box numbers to zero, update the parent POM to 1.1.19, and bump the project version to 6.2.2. Refresh IntelliJ workspace metadata for the new address classes.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/storedobject/common/AUAddress.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/storedobject/common/AUAddress.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/storedobject/common/Address.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/storedobject/common/Address.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/storedobject/common/NZAddress.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/storedobject/common/NZAddress.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -46,61 +51,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2270503982386445E-7" />
-      <entry key="MS500" value="0.052225239131029555" />
-      <entry key="S2" value="0.7733323768876976" />
-      <entry key="S5" value="1.3630156349924343" />
-      <entry key="S10" value="1.6610736180300625" />
-      <entry key="S30" value="2.600178723371985" />
-      <entry key="S60" value="4.024426034198507" />
-      <entry key="M2" value="5.664648185020139" />
-      <entry key="M5" value="9.503131667199806" />
-      <entry key="M10" value="17.13963647781236" />
-      <entry key="M15" value="23.519340292969453" />
-      <entry key="M30" value="37.5154761912299" />
-      <entry key="H1" value="59.181326986811456" />
-      <entry key="H2" value="92.37178791004324" />
-      <entry key="H4" value="142.899324758595" />
-      <entry key="D1" value="285.25306700444935" />
-      <entry key="W1" value="336.1727666048403" />
+      <entry key="MS100" value="1.0000000000171858" />
+      <entry key="MS500" value="1.0070312650765119" />
+      <entry key="S2" value="1.2895732015486607" />
+      <entry key="S5" value="1.6091206839273107" />
+      <entry key="S10" value="1.7804618401639547" />
+      <entry key="S30" value="1.9212268512130026" />
+      <entry key="S60" value="2.00612318184458" />
+      <entry key="M2" value="2.450293328363154" />
+      <entry key="M5" value="4.413408685281604" />
+      <entry key="M10" value="8.272545727859764" />
+      <entry key="M15" value="11.967438791580305" />
+      <entry key="M30" value="22.653924735936176" />
+      <entry key="H1" value="44.16321229073365" />
+      <entry key="H2" value="81.41278413446581" />
+      <entry key="H4" value="138.26458164880802" />
+      <entry key="D1" value="301.6005666324593" />
+      <entry key="W1" value="362.1848622380648" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000000000002" />
-      <entry key="S10" value="1.0000000163743905" />
-      <entry key="S30" value="1.0026351360925865" />
-      <entry key="S60" value="1.0707937678329884" />
-      <entry key="M2" value="1.5706013218946968" />
-      <entry key="M5" value="4.259664103217794" />
-      <entry key="M10" value="8.967237162085993" />
-      <entry key="M15" value="12.818835799612712" />
-      <entry key="M30" value="23.253943880474715" />
-      <entry key="H1" value="44.97706512356591" />
-      <entry key="H2" value="81.46454031374309" />
-      <entry key="H4" value="133.07468113128175" />
-      <entry key="D1" value="258.6436134395447" />
-      <entry key="W1" value="300.12336003514383" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="4.351459517113092E-219" />
+      <entry key="S2" value="3.130183724594145E-55" />
+      <entry key="S5" value="2.360559468842151E-22" />
+      <entry key="S10" value="2.429353001461036E-11" />
+      <entry key="S30" value="5.85794404793447E-4" />
+      <entry key="S60" value="0.041754565703142406" />
+      <entry key="M2" value="0.3545956494209468" />
+      <entry key="M5" value="1.5242896346058672" />
+      <entry key="M10" value="3.6196934162173378" />
+      <entry key="M15" value="5.661231734624363" />
+      <entry key="M30" value="12.28215225224842" />
+      <entry key="H1" value="29.26142921885212" />
+      <entry key="H2" value="64.76453843719187" />
+      <entry key="H4" value="120.52993980689679" />
+      <entry key="D1" value="266.0344020432463" />
+      <entry key="W1" value="316.34149383448215" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.001098690890471696" />
-      <entry key="MS500" value="0.277464495932879" />
-      <entry key="S2" value="1.3411874698024897" />
-      <entry key="S5" value="2.130159403533083" />
-      <entry key="S10" value="2.530469659896669" />
-      <entry key="S30" value="3.5550561152228726" />
-      <entry key="S60" value="5.069329985997981" />
-      <entry key="M2" value="7.216063182996134" />
-      <entry key="M5" value="13.738555954174759" />
-      <entry key="M10" value="26.078964446791588" />
-      <entry key="M15" value="36.31066173007547" />
-      <entry key="M30" value="60.74341875312207" />
-      <entry key="H1" value="104.13217654140774" />
-      <entry key="H2" value="173.81141352429245" />
-      <entry key="H4" value="275.95253865212266" />
-      <entry key="D1" value="543.889032288361" />
-      <entry key="W1" value="636.2948294107822" />
+      <entry key="MS100" value="3.3386898926005536E-10" />
+      <entry key="MS500" value="0.013493938990030294" />
+      <entry key="S2" value="0.5023073080848706" />
+      <entry key="S5" value="1.1344391367458182" />
+      <entry key="S10" value="1.5025921936855164" />
+      <entry key="S30" value="1.8182484300250663" />
+      <entry key="S60" value="1.9930315711176372" />
+      <entry key="M2" value="2.7703290452793228" />
+      <entry key="M5" value="5.912307499598861" />
+      <entry key="M10" value="11.868933794375609" />
+      <entry key="M15" value="17.606657720619243" />
+      <entry key="M30" value="34.916086993471176" />
+      <entry key="H1" value="73.40422719119637" />
+      <entry key="H2" value="146.1559373605465" />
+      <entry key="H4" value="258.774410791131" />
+      <entry key="D1" value="567.6270388611198" />
+      <entry key="W1" value="678.5249816180045" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -346,14 +351,6 @@
       <workItem from="1778044574803" duration="6427000" />
       <workItem from="1778521368606" duration="98000" />
       <workItem from="1781126285405" duration="1433000" />
-    </task>
-    <task id="LOCAL-00061" summary="Version 5.0.2  &#10;Note: Requires Java 21. If you want to use older versions of Java, please use 4.x versions.&#10;&#10;Replace daemon threads with virtual threads for improved performance&#10;&#10;Dropped the class DaemonThread. You can use virtual thread instead of such a class.  &#10;&#10;Replaced all custom daemon thread implementations with virtual threads to leverage modern concurrency features. The transition improves system resource management and aligns with Java 21's capabilities. Also included minor bug fixes and optimizations for thread-safe behaviors.">
-      <option name="closed" value="true" />
-      <created>1740509539937</created>
-      <option name="number" value="00061" />
-      <option name="presentableId" value="LOCAL-00061" />
-      <option name="project" value="LOCAL" />
-      <updated>1740509539937</updated>
     </task>
     <task id="LOCAL-00062" summary="Version 5.0.2  &#10;Note: Requires Java 21. If you want to use older versions of Java, please use 4.x versions.&#10;&#10;Replace daemon threads with virtual threads for improved performance&#10;&#10;Dropped the class DaemonThread. You can use virtual thread instead of such a class.  &#10;&#10;Replaced all custom daemon thread implementations with virtual threads to leverage modern concurrency features. The transition improves system resource management and aligns with Java 21's capabilities. Also included minor bug fixes and optimizations for thread-safe behaviors.">
       <option name="closed" value="true" />
@@ -739,7 +736,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797414008744</updated>
     </task>
-    <option name="localTasksCounter" value="110" />
+    <task id="LOCAL-00110" summary="Add Australian and New Zealand address support&#10;&#10;Add country-specific address parsing and formatting, including state and suburb/RD handling and required postal-code validation. Clamp negative PO Box numbers to zero, update the parent POM to 1.1.19, and bump the project version to 6.2.2. Refresh IntelliJ workspace metadata for the new address classes.">
+      <option name="closed" value="true" />
+      <created>1797414718433</created>
+      <option name="number" value="00110" />
+      <option name="presentableId" value="LOCAL-00110" />
+      <option name="project" value="LOCAL" />
+      <updated>1797414718434</updated>
+    </task>
+    <option name="localTasksCounter" value="111" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
