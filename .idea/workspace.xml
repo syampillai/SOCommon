@@ -4,10 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6819301b-b0eb-4636-aa7a-2fa7b299ba45" name="Changes" comment="Refine address handling, add NPAddress support, and upgrade version to 6.2.0&#10;&#10;Refactored `Address` class with extensible methods for country formatting and line building. Added `NPAddress` for Nepal-specific addresses with ward support. Updated `USAddress` line formatting and ZIP code handling. Simplified `StringUtility#toString()` with pattern matching. Upgraded project version to 6.2.0 in `pom.xml` and `README.md`.">
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+    <list default="true" id="6819301b-b0eb-4636-aa7a-2fa7b299ba45" name="Changes" comment="Add Australian and New Zealand address support&#10;&#10;Add country-specific address parsing and formatting, including state and suburb/RD handling and required postal-code validation. Clamp negative PO Box numbers to zero, update the parent POM to 1.1.19, and bump the project version to 6.2.2. Refresh IntelliJ workspace metadata for the new address classes.">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/storedobject/common/AUAddress.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/storedobject/common/NZAddress.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/storedobject/common/PhoneNumber.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/storedobject/common/PhoneNumber.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/storedobject/common/Address.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/storedobject/common/Address.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,61 +53,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000001922862" />
-      <entry key="S10" value="1.0000180225607795" />
-      <entry key="S30" value="1.0407033219209465" />
-      <entry key="S60" value="1.2844920222844878" />
-      <entry key="M2" value="1.7540732694190315" />
-      <entry key="M5" value="2.483726407394739" />
-      <entry key="M10" value="3.895447484903025" />
-      <entry key="M15" value="5.4858492031507105" />
-      <entry key="M30" value="9.315116582858758" />
-      <entry key="H1" value="16.004463479386803" />
-      <entry key="H2" value="34.88839376676849" />
-      <entry key="H4" value="73.774698103774" />
-      <entry key="D1" value="172.42566807743893" />
-      <entry key="W1" value="203.24833048980437" />
+      <entry key="MS100" value="1.0011775467067292" />
+      <entry key="MS500" value="1.2595348176357644" />
+      <entry key="S2" value="1.7137545784856787" />
+      <entry key="S5" value="1.873845635907334" />
+      <entry key="S10" value="1.947625121261758" />
+      <entry key="S30" value="2.7418395031042575" />
+      <entry key="S60" value="4.132599932907583" />
+      <entry key="M2" value="5.7402743499286055" />
+      <entry key="M5" value="9.553678655823033" />
+      <entry key="M10" value="17.185158736139336" />
+      <entry key="M15" value="23.560966228590285" />
+      <entry key="M30" value="37.54866008217548" />
+      <entry key="H1" value="59.20749528870997" />
+      <entry key="H2" value="92.39220774353919" />
+      <entry key="H4" value="142.91511864566218" />
+      <entry key="D1" value="285.2583213414589" />
+      <entry key="W1" value="336.1736512083578" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="6.268531703514337E-91" />
-      <entry key="S2" value="3.2266425280777135E-23" />
-      <entry key="S5" value="1.3973786958565756E-9" />
-      <entry key="S10" value="5.194099041866481E-5" />
-      <entry key="S30" value="0.058988514505799124" />
-      <entry key="S60" value="0.3446188510482893" />
-      <entry key="M2" value="0.9029885780992996" />
-      <entry key="M5" value="2.6116254090799993" />
-      <entry key="M10" value="5.900858752184618" />
-      <entry key="M15" value="8.764597518511605" />
-      <entry key="M30" value="14.365553244030798" />
-      <entry key="H1" value="21.942904297233074" />
-      <entry key="H2" value="39.9574158260955" />
-      <entry key="H4" value="73.21188165193936" />
-      <entry key="D1" value="149.35426502615653" />
-      <entry key="W1" value="171.85032125126472" />
+      <entry key="MS500" value="4.629494612440439E-155" />
+      <entry key="S2" value="2.6084552817152754E-39" />
+      <entry key="S5" value="3.68598325851278E-16" />
+      <entry key="S10" value="1.9199133557805757E-8" />
+      <entry key="S30" value="0.00277870139070282" />
+      <entry key="S60" value="0.07269665728995023" />
+      <entry key="M2" value="0.5782191629780515" />
+      <entry key="M5" value="3.2770021987121023" />
+      <entry key="M10" value="7.9883978575718215" />
+      <entry key="M15" value="11.839753482335936" />
+      <entry key="M30" value="22.273628355305163" />
+      <entry key="H1" value="43.99651053270688" />
+      <entry key="H2" value="80.48232791483548" />
+      <entry key="H4" value="132.08927862921777" />
+      <entry key="D1" value="257.64835921278944" />
+      <entry key="W1" value="299.1241471470183" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.005410583859808297" />
-      <entry key="MS500" value="0.3520860567280201" />
-      <entry key="S2" value="0.7703040950353737" />
-      <entry key="S5" value="0.9008757220345023" />
-      <entry key="S10" value="0.9492029358728372" />
-      <entry key="S30" value="1.0775441667058248" />
-      <entry key="S60" value="1.6057357323584165" />
-      <entry key="M2" value="2.6336005476338005" />
-      <entry key="M5" value="5.072943960173928" />
-      <entry key="M10" value="9.77267300362264" />
-      <entry key="M15" value="14.227409032225914" />
-      <entry key="M30" value="23.661625985587452" />
-      <entry key="H1" value="37.93221976521202" />
-      <entry key="H2" value="74.83163579911243" />
-      <entry key="H4" value="146.97306702507493" />
-      <entry key="D1" value="321.77498690596184" />
-      <entry key="W1" value="375.0978249494937" />
+      <entry key="MS100" value="0.007865634189654306" />
+      <entry key="MS500" value="0.5185900338866269" />
+      <entry key="S2" value="1.3959042367434167" />
+      <entry key="S5" value="1.7288602581078343" />
+      <entry key="S10" value="1.8717203095999981" />
+      <entry key="S30" value="2.717938143421898" />
+      <entry key="S60" value="4.190306214483819" />
+      <entry key="M2" value="6.304788572153086" />
+      <entry key="M5" value="12.808592808979983" />
+      <entry key="M10" value="25.146711250782143" />
+      <entry key="M15" value="35.37391477550474" />
+      <entry key="M30" value="59.79664291823257" />
+      <entry key="H1" value="103.17796799412658" />
+      <entry key="H2" value="172.8497101014888" />
+      <entry key="H4" value="274.9829749855008" />
+      <entry key="D1" value="542.8990401440047" />
+      <entry key="W1" value="635.2965022493563" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -119,46 +122,48 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.DateUtility.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HTMLText.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HTTP2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.IPLocation.executor&quot;: &quot;Run&quot;,
-    &quot;Application.JSON.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NPAddress.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringList.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringUtility.executor&quot;: &quot;Run&quot;,
-    &quot;Application.USAddress.executor&quot;: &quot;Run&quot;,
-    &quot;Maven.so-common [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.so-common [deploy].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.so-common [install].executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/syam/IdeaProjects/SOComponents&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
-    &quot;show.migrate.to.gradle.popup&quot;: &quot;false&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AUAddress.executor": "Run",
+    "Application.DateUtility.executor": "Run",
+    "Application.HTMLText.executor": "Run",
+    "Application.HTTP2.executor": "Run",
+    "Application.IPLocation.executor": "Run",
+    "Application.JSON.executor": "Run",
+    "Application.NPAddress.executor": "Run",
+    "Application.NZAddress.executor": "Run",
+    "Application.StringList.executor": "Run",
+    "Application.StringUtility.executor": "Run",
+    "Application.USAddress.executor": "Run",
+    "Maven.so-common [clean].executor": "Run",
+    "Maven.so-common [deploy].executor": "Run",
+    "Maven.so-common [install].executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/syam/IdeaProjects/SOComponents",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "show.migrate.to.gradle.popup": "false",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration default="true" type="JetRunConfigurationType">
       <module name="SOCommon" />
@@ -190,8 +195,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.200" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
       </set>
     </attachedChunks>
   </component>
@@ -348,14 +353,6 @@
       <workItem from="1778044574803" duration="6427000" />
       <workItem from="1778521368606" duration="98000" />
       <workItem from="1781126285405" duration="1433000" />
-    </task>
-    <task id="LOCAL-00058" summary="Upgrade Java version and update to version 5.0.0&#10;&#10;Updated project to use Java 21 (JDK and Maven configuration). Bumped version in pom.xml to 5.0.0. Replaced thread executor with virtual threads for improved performance.  &#10;Note: Requires Java 21. If you want to use older versions of Java, please use 4.x versions.">
-      <option name="closed" value="true" />
-      <created>1740475575759</created>
-      <option name="number" value="00058" />
-      <option name="presentableId" value="LOCAL-00058" />
-      <option name="project" value="LOCAL" />
-      <updated>1740475575759</updated>
     </task>
     <task id="LOCAL-00059" summary="Upgrade Java version and update to version 5.0.0&#10;&#10;Updated project to use Java 21 (JDK and Maven configuration). Bumped version in pom.xml to 5.0.0. Replaced thread executor with virtual threads for improved performance.  &#10;Note: Requires Java 21. If you want to use older versions of Java, please use 4.x versions.">
       <option name="closed" value="true" />
@@ -741,14 +738,21 @@
       <option name="project" value="LOCAL" />
       <updated>1795120526873</updated>
     </task>
-    <option name="localTasksCounter" value="107" />
+    <task id="LOCAL-00107" summary="Add Nepal phone number support and upgrade version to 6.2.1&#10;&#10;Added `NP` case in `PhoneNumber#getLength()` with special handling for +9779 prefix (13 digits) and default 11-digit length. Upgraded project version to 6.2.1 in `pom.xml` and `README.md`.">
+      <option name="closed" value="true" />
+      <created>1795455237831</created>
+      <option name="number" value="00107" />
+      <option name="presentableId" value="LOCAL-00107" />
+      <option name="project" value="LOCAL" />
+      <updated>1795455237831</updated>
+    </task>
+    <option name="localTasksCounter" value="108" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Update project version to 6.0.2 and clean up configurations&#10;&#10;Bumped the project version from 6.0.1 to 6.0.2 across pom.xml and README.md. Removed unused Maven plugins and unnecessary tasks from `.idea/workspace.xml` to streamline project configuration." />
     <MESSAGE value="Update the project version to 6.0.3 and refine configurations&#10;&#10;Bumped the project version from 6.0.2 to 6.0.3 in pom.xml. Improved code clarity by fixing comments, trimming XML node logic, and refining JavaDocs. Cleaned up `.idea/workspace.xml` by removing obsolete tasks and dependencies to streamline the development setup." />
     <MESSAGE value="Update the project version to 6.0.4 and improve documentation&#10;&#10;Bumped the project version from 6.0.3 to 6.0.4 in pom.xml and README.md. Enhanced comments, fixed typos, and improved JavaDocs for better clarity. Refined `.idea/workspace.xml` by removing obsolete entries and updating index configurations." />
     <MESSAGE value="Updated the project version to 6.0.4&#10;&#10;Improved comments. DateUtility class uses 24-hour formats by default. StringUtility class's toString(Object) method correctly handles timestamps." />
@@ -773,6 +777,7 @@
     <MESSAGE value="Upgrade project version to 6.1.10, update parent POM to 1.1.16, and refactor `TriFunction` interface." />
     <MESSAGE value="Upgrade project version to 6.1.11 and update parent POM to 1.1.18." />
     <MESSAGE value="Refine address handling, add NPAddress support, and upgrade version to 6.2.0&#10;&#10;Refactored `Address` class with extensible methods for country formatting and line building. Added `NPAddress` for Nepal-specific addresses with ward support. Updated `USAddress` line formatting and ZIP code handling. Simplified `StringUtility#toString()` with pattern matching. Upgraded project version to 6.2.0 in `pom.xml` and `README.md`." />
-    <option name="LAST_COMMIT_MESSAGE" value="Refine address handling, add NPAddress support, and upgrade version to 6.2.0&#10;&#10;Refactored `Address` class with extensible methods for country formatting and line building. Added `NPAddress` for Nepal-specific addresses with ward support. Updated `USAddress` line formatting and ZIP code handling. Simplified `StringUtility#toString()` with pattern matching. Upgraded project version to 6.2.0 in `pom.xml` and `README.md`." />
+    <MESSAGE value="Add Nepal phone number support and upgrade version to 6.2.1&#10;&#10;Added `NP` case in `PhoneNumber#getLength()` with special handling for +9779 prefix (13 digits) and default 11-digit length. Upgraded project version to 6.2.1 in `pom.xml` and `README.md`." />
+    <option name="LAST_COMMIT_MESSAGE" value="Add Nepal phone number support and upgrade version to 6.2.1&#10;&#10;Added `NP` case in `PhoneNumber#getLength()` with special handling for +9779 prefix (13 digits) and default 11-digit length. Upgraded project version to 6.2.1 in `pom.xml` and `README.md`." />
   </component>
 </project>

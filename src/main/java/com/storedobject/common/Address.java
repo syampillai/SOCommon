@@ -507,7 +507,7 @@ public abstract class Address {
     }
 
     /**
-     * Parse the address for the extra lines part.
+     * Parse the address for the extra lines part. Also, other fields can be checked for validity.
      *
      * @return True if successful.
      * @throws SOException If any errors.
@@ -869,7 +869,7 @@ public abstract class Address {
      *
      * @return Country.
      */
-    public Country getCountry() {
+    public final Country getCountry() {
         return country;
     }
 
@@ -888,7 +888,7 @@ public abstract class Address {
      * @param poBox Post Box number
      */
     public final void setPOBox(int poBox) {
-        this.poBox = poBox;
+        this.poBox = Math.max(poBox, 0);
     }
 
     /**
