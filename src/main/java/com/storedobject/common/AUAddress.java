@@ -71,7 +71,7 @@ public class AUAddress extends Address {
      *
      * @return the state abbreviations
      */
-    public String[] getStates() {
+    public static String[] getStates() {
         return states;
     }
 
